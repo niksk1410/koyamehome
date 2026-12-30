@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/((?!index\\.html$|photos/|favicon\\.ico$|_vercel/|\\.well-known/).+)",
+      "destination": "https://trybehire.vercel.app/$1",
+      "permanent": false
+    }
+  ]
+}
